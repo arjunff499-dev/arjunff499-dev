@@ -1,5 +1,5 @@
 # 💫 About Me:
-iam computer hardware engineering student , vibe coder, cyber security expert, MS office specialist 
+iam computer hardware engineering student , vibe coder, MS office specialist 
 
 
 ## 🌐 Socials:
